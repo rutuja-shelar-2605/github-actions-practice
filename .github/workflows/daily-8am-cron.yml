@@ -10,3 +10,9 @@ jobs:
     steps:
       - name: Print Message
         run: echo "This is a cron job running daily at 8 AM"
+
+      - name: Display Date and Time
+        run: date
+
+      - name: Completion Message
+        run: echo "Cron Job Completed Successfully!"
