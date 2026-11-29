@@ -1,0 +1,12 @@
+name: Cron Job Daily
+
+on:
+  schedule:
+    - cron: '0 8 * * *'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Message
+        run: echo "This is a cron job running daily at 8 AM"
